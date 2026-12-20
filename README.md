@@ -46,6 +46,24 @@
 | 8 | 📋 **To-Do Kelompok** | Tugas kelompok, penanggung jawab, dan status |
 | 9 | 📌 **Tambah Tugas Kelompok** | Tugas baru dengan penanggung jawab |
 
+## 🖼️ Tangkapan Layar
+
+<p align="center">
+  <img src="01-login.jpeg" width="200">
+  <img src="02-registrasi.jpeg" width="200">
+  <img src="03-daftar-tugas.jpeg" width="200">
+</p>
+<p align="center">
+  <img src="04-tambah-tugas.jpeg" width="200">
+  <img src="05-detail-tugas.jpeg" width="200">
+  <img src="06-daftar-kelompok.jpeg" width="200">
+</p>
+<p align="center">
+  <img src="07-buat-kelompok.jpeg" width="200">
+  <img src="08-todo-kelompok.jpeg" width="200">
+  <img src="09-tambah-tugas-kelompok.jpeg" width="200">
+</p>
+
 ## 🧮 Cara Progres Dihitung
 
 ```
