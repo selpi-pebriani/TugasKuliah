@@ -48,21 +48,23 @@
 
 ## 🖼️ Tangkapan Layar
 
-<p align="center">
-  <img src="01-login.jpeg" width="200">
-  <img src="02-registrasi.jpeg" width="200">
-  <img src="03-daftar-tugas.jpeg" width="200">
-</p>
-<p align="center">
-  <img src="04-tambah-tugas.jpeg" width="200">
-  <img src="05-detail-tugas.jpeg" width="200">
-  <img src="06-daftar-kelompok.jpeg" width="200">
-</p>
-<p align="center">
-  <img src="07-buat-kelompok.jpeg" width="200">
-  <img src="08-todo-kelompok.jpeg" width="200">
-  <img src="09-tambah-tugas-kelompok.jpeg" width="200">
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><img src="01-login.jpeg" width="200"><br><b>1. Login</b><br><sub>Masuk dengan email dan kata sandi</sub></td>
+    <td align="center"><img src="02-registrasi.jpeg" width="200"><br><b>2. Registrasi</b><br><sub>Membuat akun baru</sub></td>
+    <td align="center"><img src="03-daftar-tugas.jpeg" width="200"><br><b>3. Daftar Tugas</b><br><sub>Progres hari ini dan tugas pribadi</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="04-tambah-tugas.jpeg" width="200"><br><b>4. Tambah Tugas</b><br><sub>Judul, catatan, tenggat, prioritas</sub></td>
+    <td align="center"><img src="05-detail-tugas.jpeg" width="200"><br><b>5. Detail Tugas</b><br><sub>Tandai selesai, ubah, atau hapus</sub></td>
+    <td align="center"><img src="06-daftar-kelompok.jpeg" width="200"><br><b>6. Daftar Kelompok</b><br><sub>Kelompok beserta bar progres</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="07-buat-kelompok.jpeg" width="200"><br><b>7. Buat Kelompok</b><br><sub>Nama, mata kuliah, dan anggota</sub></td>
+    <td align="center"><img src="08-todo-kelompok.jpeg" width="200"><br><b>8. To-Do Kelompok</b><br><sub>Tugas, penanggung jawab, dan status</sub></td>
+    <td align="center"><img src="09-tambah-tugas-kelompok.jpeg" width="200"><br><b>9. Tambah Tugas Kelompok</b><br><sub>Tugas baru untuk anggota</sub></td>
+  </tr>
+</table>
 
 ## 🧮 Cara Progres Dihitung
 
