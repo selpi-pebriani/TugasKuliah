@@ -1,0 +1,6 @@
+CARA PAKAI
+1. Klik kanan zip > Extract All.
+2. Buka Android Studio > Open > pilih folder hasil ekstrak yang ISINYA ada file settings.gradle.kts (klik 1x lalu Select Folder).
+3. Pilih Trust Project, tunggu Gradle sync selesai (butuh internet).
+4. Colokkan HP (USB debugging ON), pilih HP di atas, klik tombol Run (segitiga hijau).
+Login demo: selvi@email.com / 123456
